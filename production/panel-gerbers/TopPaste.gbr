@@ -1,0 +1,10 @@
+%TF.GenerationSoftware,Novarm,DipTrace,5.1.0.3*%
+%TF.CreationDate,2025-08-07T12:59:08-05:00*%
+%FSLAX26Y26*%
+%MOIN*%
+%TF.FileFunction,Paste,Top*%
+%TF.Part,Single*%
+G75*
+G01*
+%LPD*%
+M02*
