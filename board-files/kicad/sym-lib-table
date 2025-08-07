@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 0)
+  (lib (name "beehive-eagle-import")(type "KiCad")(uri "${KIPRJMOD}/beehive-eagle-import.kicad_sym")(options "")(descr ""))
+)
